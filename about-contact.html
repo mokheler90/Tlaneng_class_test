@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joy in A Box - About & Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-icons">
+            <a href="#" title="Account"><i class="fas fa-user"></i></a>
+            <a href="#" title="Favourites"><i class="fas fa-heart"></i></a>
+            <a href="#" title="Cart"><i class="fas fa-shopping-cart"></i></a>
+        </div>
+        <a href="index.html" class="logo">Joy in A Box</a>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="decor.html">Décor <i class="fas fa-chevron-down" style="font-size: 0.8em;"></i></a>
+                <ul>
+                    <li><a href="decor.html#lighting">Lighting</a></li>
+                    <li><a href="decor.html#vases">Vases</a></li>
+                    <li><a href="decor.html#art">Wall Art</a></li>
+                </ul>
+            </li>
+            <li><a href="made-to-order.html">Made-To-Order</a></li>
+            <li><a href="fluff-snuggles.html">Fluff & Snuggles <i class="fas fa-chevron-down" style="font-size: 0.8em;"></i></a>
+                <ul>
+                    <li><a href="fluff-snuggles.html#textiles">Textiles</a></li>
+                    <li><a href="fluff-snuggles.html#cushions">Cushions</a></li>
+                    <li><a href="fluff-snuggles.html#blankets">Blankets</a></li>
+                </ul>
+            </li>
+            <li><a href="about-contact.html">About/Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1>About Joy in A Box</h1>
+        <section style="display: flex; flex-wrap: wrap; align-items: center; margin-top: 20px;">
+            <div style="flex: 1; min-width: 300px; padding: 20px;">
+                <p>Joy in A Box was founded with a simple mission: to bring beauty and joy into every home. We believe that your living space should reflect your personality and provide a sanctuary of comfort.</p>
+                <br>
+                <p>Our team of dedicated designers and artisans work tirelessly to source and create premium home décor items that are both stylish and functional. From elegant vases to cozy textiles, every piece in our collection is chosen with love and care.</p>
+            </div>
+            <div style="flex: 1; min-width: 300px; text-align: center;">
+                <img src="images/woman.jpg" alt="About Us" width="400" height="500" style="border-radius: 8px;">
+            </div>
+        </section>
+
+        <section style="margin-top: 60px;">
+            <h2>Contact Us</h2>
+            <p>Have a question or want to discuss a custom order? Get in touch with us!</p>
+            <br>
+            <div style="display: flex; flex-wrap: wrap; gap: 40px;">
+                <div style="flex: 1; min-width: 300px;">
+                    <h3>Send us a Message</h3>
+                    <form style="margin-top: 20px;">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <input type="text" placeholder="Subject">
+                        <textarea rows="5" placeholder="Your Message" required></textarea>
+                        <button type="submit">Send Message</button>
+                    </form>
+                </div>
+                <div style="flex: 1; min-width: 300px;">
+                    <h3>Contact Information</h3>
+                    <ul style="list-style: none; margin-top: 20px;">
+                        <li style="margin-bottom: 15px;"><strong>Email:</strong> tlaleng mokhele3@gmail.com</li>
+                        <li style="margin-bottom: 15px;"><strong>Phone/WhatsApp:</strong> +266 56118269</li>
+                        <li style="margin-bottom: 15px;"><strong>Address:</strong> 123 Decor Lane, Comfort City, Lesotho</li>
+                        <li style="margin-bottom: 15px;"><strong>Business Hours:</strong> Mon - Fri: 9 AM - 6 PM</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Floating Buttons -->
+    <a href="#" class="floating-btn scroll-top-btn" onclick="window.scrollTo(0,0); return false;"><i class="fas fa-arrow-up"></i></a>
+    <a href="https://wa.me/26656118269" class="floating-btn whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Newsletter</h4>
+                <form>
+                    <input type="email" placeholder="Enter your email">
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li>Email: tlaleng mokhele3@gmail.com</li>
+                    <li>Phone: +266 56118269</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Social Media</h4>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Pinterest</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Company Info</h4>
+                <ul>
+                    <li><a href="about-contact.html">About Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <center><p>&copy; 2026 Joy in A Box. All rights reserved.</p></center>
+    </footer>
+
+</body>
+</html>
